@@ -2,6 +2,7 @@ public class ceiling {
     static void main(String[] args) {
         int[] arr = {2,3,5,9,14,16,18};
         int target = 20;
+        // ceiling = smallest element in array >= target
         int ans = findceiling(arr,target);
         System.out.println(ans);
     }
